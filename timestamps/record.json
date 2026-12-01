@@ -1,0 +1,40 @@
+{
+  "archive_date": "2026-11-22",
+  "github_publication_date": "2026-12-01",
+  "bitcoin": {
+    "height": 976993,
+    "block_hash": "0000000000000000000115eb8f6d8a27f6f4e1431be1a934d4d427316bc6f3b9",
+    "header_hex": "0000002e56a0a26820246219056670b09d0499705d3f279c9b6501000000000000000000b07eced79697799c5e583a2c73f786cc85b1ce7b4ac94289c4511a75fb40ba244d72026b73160217d6e54891",
+    "merkle_root": "24ba40fb751a51c48942c94a7bceb185cc86f7732c3a585e9c799796d7ce7eb0",
+    "bits": "17021673",
+    "block_time_utc": "2026-11-22T04:40:45+00:00",
+    "verification_mode": "two_mainnet_explorers_plus_local_pow",
+    "sources": [
+      "https://blockstream.info/api",
+      "https://mempool.space/api"
+    ]
+  },
+  "anchored_documents": [
+    {
+      "pdf": "papers/main.pdf",
+      "pdf_sha256": "62f63a240091223f59b2a5db23f4bec8546b188a28a4205d7cc34aa32af4ae93",
+      "initial_ots": "timestamps/initial/main.pdf.ots",
+      "initial_ots_sha256": "595a61a4e55e7e3a03add43a14317799e269b936529ec195c5c6a3e118f92973",
+      "anchored_ots": "papers/main.pdf.ots",
+      "anchored_ots_sha256": "06d3b2e4b7ec151c57088f18472da003dfb6d85ffc243c3cfea67219988a9f88"
+    },
+    {
+      "pdf": "papers/locality-counterexample.pdf",
+      "pdf_sha256": "dd6f234c2845a0b73d2547ef8dbe71c453bd925bc8ccc4b7780dc3943f539b57",
+      "initial_ots": "timestamps/initial/locality-counterexample.pdf.ots",
+      "initial_ots_sha256": "a171941452d6564d5c9a26a543c966b4567064e431b5c18f086b550912276cf6",
+      "anchored_ots": "papers/locality-counterexample.pdf.ots",
+      "anchored_ots_sha256": "88f6d0e7e590a8259df9def933360ad5d28918f9c463fc0aa43608dd0aff6793"
+    }
+  ],
+  "supplemental_material": {
+    "pdf": "papers/supplemental.pdf",
+    "sha256": "52ebf4e7bde1c21f0615fec220bc2d2b5a231e852734c7dc90445d3efa7d2d1b",
+    "timestamp_status": "SHA-256 recorded in archive snapshot; no separate historical OTS receipt."
+  }
+}
